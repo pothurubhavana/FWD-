@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: blue;
+        }
+
+        form {
+            width: 300px;
+            margin: 100px auto;
+            background: white;
+            padding: 20px;
+            border: 1px solid ;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            background-color: green;
+            color: white;
+            border: none;
+        }
+    </style>
+
+    <script>
+        function validateForm() {
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            let namePattern = /^[A-Za-z]+$/;
+            let passPattern = /^(?=.*[0-9])(?=.*[!@#$%^&*]).+$/;
+
+            if (!namePattern.test(username)) {
+                alert("Username should contain only alphabets.");
+                return false;
+            }
+
+            if (!passPattern.test(password)) {
+                alert("Password must contain at least one number and one special character.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+
+<form onsubmit="return validateForm()">
+    <h2 style="text-align:center;">Login Form</h2>
+
+    <label>Username:</label>
+    <input type="text" id="username" required>
+
+    <label>Password:</label>
+    <input type="password" id="password" required>
+
+    <button type="submit">Login</button>
+</form>
+
+</body>
+</html>

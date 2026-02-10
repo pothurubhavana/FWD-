@@ -1,0 +1,36 @@
+!DOCTYPE html>
+<html>
+<head>
+  <title>Library Membership</title>
+  <style>
+    body { font-family: Arial; }
+    form { width: 300px; margin: auto; }
+    label { display: block; margin-top: 10px; }
+    input, select { width: 100%; padding: 5px; margin-top: 5px; }
+    
+  </style>
+</head>
+<body>
+  <h2>Library Membership</h2>
+  <form>
+    <label>Name:</label>
+    <input type="text" name="name" required>
+
+    <label>Register Number:</label>
+    <input type="text" name="regno" required pattern="LIB\d{4}" placeholder="LIB1234">
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Membership Type:</label>
+    <select name="type" required>
+      <option value="">Select</option>
+      <option value="student">Student</option>
+      <option value="faculty">Faculty</option>
+      <option value="public">Public</option>
+    </select>
+
+    <input type="submit" value="Join">
+  </form>
+</body>
+</html>

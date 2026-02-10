@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Feedback Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header, footer {
+            text-align: center;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+        }
+
+        main {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .rating input {
+            width: auto;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            background-color: green;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Student Feedback Form</h2>
+</header>
+
+<main>
+    <section>
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Department:</label>
+            <select required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+            </select>
+
+            <label>Rating:</label>
+            <div class="rating">
+                <input type="radio" name="rating" required> Excellent
+                <input type="radio" name="rating"> Good
+                <input type="radio" name="rating"> Average
+            </div>
+
+            <label>Suggestions:</label>
+            <textarea rows="4" placeholder="Write suggestions..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© Student Feedback System</p>
+</footer>
+
+</body>
+</html>

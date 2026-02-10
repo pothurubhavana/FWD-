@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz Login</title>
+  <style>
+    body { font-family: Arial; }
+    form { width: 300px; margin: auto; }
+    label { display: block; margin-top: 10px; }
+    input { width: 100%; padding: 5px; margin-top: 5px; }
+    input[type=submit] { background: #FF9800; color: white; border: none; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <h1>Quiz Login</h1>
+  <form>
+    <label>Username:</label>
+    <input type="text" name="username" required pattern="[A-Za-z]+">
+
+    <label>Password:</label>
+    <input type="password" name="password" required 
+           pattern="(?=.*[0-9])(?=.*[!@#$%^&*]).{6,}">
+
+    <input type="submit" value="Login">
+  </form>
+</body>
+</html>

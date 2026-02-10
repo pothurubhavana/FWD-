@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hostel Complaint</title>
+  <style>
+    body { font-family: Arial; }
+    form { width: 300px; margin: auto; }
+    label { display: block; margin-top: 10px; }
+    input, textarea, select { width: 100%; padding: 5px; margin-top: 5px; }
+    input[type=submit] { background: #9C27B0; color: white; border: none; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <h2>Hostel Complaint</h2>
+  <form>
+    <label>Name:</label>
+    <input type="text" name="name" required>
+
+    <label>Room Number:</label>
+    <input type="number" name="room" required>
+
+    <label>Issue Type:</label>
+    <select name="issue" required>
+      <option value="">Select</option>
+      <option value="cleaning">Cleaning</option>
+      <option value="maintenance">Maintenance</option>
+      <option value="noise">Noise</option>
+    </select>
+
+    <label>Description:</label>
+    <textarea name="desc" minlength="20" required></textarea>
+
+    <input type="submit" value="Submit Complaint">
+  </form>
+</body>
+</html>

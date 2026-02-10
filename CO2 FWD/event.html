@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Booking Form</title>
+<style>
+body {
+    font-family: Arial;
+}
+
+form {
+    width: 300px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+}
+</style>
+</head>
+<body>
+ <h2>Event Booking</h2>
+  <form>
+    <label>Name:</label>
+    <input type="text" name="name" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Date of Event:</label>
+    <input type="date" name="date" required>
+
+    <label>Number of Seats:</label>
+    <input type="number" name="seats" min="1" max="10" required>
+
+    <input type="submit" value="Book">
+  </form>
+</body>
+</html>
